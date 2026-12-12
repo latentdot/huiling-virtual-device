@@ -1,0 +1,19 @@
+# 回聆虚拟设备 (Huiling Virtual Device)
+
+> 回聆（杭州）科技有限公司开发的 MIT 开源桌面客户端及 CLI。用于在没有 ESP32 开发板时测试兼容小智协议的语音服务端。使用自建后端不需要回聆账号。
+
+## 使用与验证
+
+- [项目首页](https://github.com/latentdot/huiling-virtual-device)：设备端模拟、绑定、唤醒、连续对话、上下行音频排查。
+- [下载与版本说明](https://github.com/latentdot/huiling-virtual-device/releases)：Mac Apple 芯片与 Windows x64 预览构建，Windows 尚待实机验证。
+- [接入服务端](https://github.com/latentdot/huiling-virtual-device/blob/main/docs/服务端接入.md)：官方服务、社区部署、回聆演示和本机回环的区别。
+- [验证记录](https://github.com/latentdot/huiling-virtual-device/blob/main/docs/验证记录.md)：0.4.0 本机 WebSocket、MQTT + UDP 测试与历史在线验证。未完成小智官方全流程或特定社区版本的端到端验证。
+- [使用指南](https://github.com/latentdot/huiling-virtual-device/blob/main/docs/使用指南.md)：本机数据、命令行及源码构建。
+
+## 关联项目与商业服务
+
+- [小智 ESP32](https://github.com/78/xiaozhi-esp32)：设备固件与协议参考。
+- [社区服务端](https://github.com/xinnan-tech/xiaozhi-esp32-server)：独立维护的开源后端。
+- [回聆 AIoT 标准平台](https://www.huilingaiot.com/projects/aiot-standard-platform/)：面向智能硬件企业的语音交互与设备运营平台，可独立部署，支持多服务商接入、在线配置和用量管理。商业平台不在本仓库内。
+- [平台演示](https://demo.huilingaiot.com/)：企业评估入口，积分价格相对较高，不建议个人长期使用。
+- [回聆科技](https://www.huilingaiot.com/)：智能硬件、固件、软件与业务系统定制开发。

@@ -1,0 +1,186 @@
+.conversationTitle {
+  gap: 10px;
+}
+.conversationTitle h1 {
+  font-size: 28px;
+  white-space: nowrap;
+}
+.modeTag {
+  color: #42538c;
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 7px;
+  background: #f0f3fe;
+  white-space: nowrap;
+}
+.wakeConfig {
+  margin: 20px 0 14px;
+}
+.wakeConfig label {
+  margin: 0;
+}
+.wakeConfig label span {
+  color: #68758b;
+  font-size: 12px;
+  margin-left: 4px;
+  font-weight: 400;
+}
+.voiceSwitch {
+  font-size: 13px;
+  color: #47536a;
+  gap: 9px;
+}
+.voiceSwitch i {
+  display: block;
+  width: 34px;
+  height: 20px;
+  background: #c2cad6;
+  border-radius: 12px;
+  transition: background 0.2s;
+  padding: 3px;
+}
+.voiceSwitch i::before {
+  content: '';
+  display: block;
+  border-radius: 50%;
+  width: 14px;
+  height: 14px;
+  background: white;
+  box-shadow: 0 1px 3px #07163433;
+  transition: transform 0.2s;
+}
+.voiceSwitch[aria-checked='true'] i {
+  background: var(--blue);
+}
+.voiceSwitch[aria-checked='true'] i::before {
+  transform: translateX(14px);
+}
+.voiceSwitch:disabled {
+  opacity: 0.55;
+}
+.wordField {
+  margin-top: 10px;
+}
+.wordField input {
+  font-size: 14px;
+}
+.wordField input:disabled {
+  color: #164437;
+  -webkit-text-fill-color: #164437;
+  opacity: 1;
+}
+.wordField.armed {
+  background: #eefaf6;
+  border-color: #afdbce;
+}
+.wordField.armed svg,
+.localOnly {
+  color: #137554;
+}
+.talk.armed svg {
+  color: white;
+}
+.restore {
+  padding: 7px;
+}
+.actions {
+  display: flex;
+  gap: 10px;
+}
+.actions .secondary {
+  margin: 0;
+}
+.actions .talk:not(.standby, .armed, .arming) {
+  background: #21314c;
+  box-shadow: none;
+}
+.actions .talk:not(.standby, .armed, .arming):hover {
+  background: #15213b;
+}
+.actions .talk svg {
+  fill: currentColor;
+  width: 15px;
+}
+.actions .standby svg,
+.actions .armed svg,
+.actions .arming svg {
+  fill: none;
+  width: 19px;
+}
+.dialogue p {
+  overflow-wrap: anywhere;
+  max-height: 4.95em;
+  overflow: auto;
+}
+.duckNote {
+  color: #08775d;
+}
+.dialogue .caption.ongoing {
+  height: 70px;
+}
+.dialogue .caption.subtitle {
+  font-size: 15px;
+  color: #17233d;
+  padding: 10px 13px;
+  background: #f3f6fa;
+  border-radius: 12px;
+}
+.subtitle span {
+  display: block;
+  overflow: auto;
+  line-height: 25px;
+  height: 50px;
+  scrollbar-width: thin;
+}
+.dialogue .actions .cut {
+  border-color: #ced9ff;
+  background: #eff4ff;
+  color: #2548ce;
+}
+.dialogue .actions .cut:hover {
+  background: #e3ebff;
+}
+.dialogue .actions .talk.playing {
+  background: #22314c;
+}
+.dialogue .caption:not(.subtitle) {
+  font-size: 13px;
+  color: #5e6c81;
+  height: 48px;
+}
+.dialogue .caption:not(:empty) {
+  overflow: auto;
+}
+@media (max-height: 690px), (max-width: 960px) {
+  .conversationTitle h1 {
+    font-size: 23px;
+  }
+  .modeTag {
+    font-size: 11px;
+    padding-inline: 7px;
+  }
+  .dialogue .caption:not(.subtitle) {
+    height: 44px;
+    margin-bottom: 8px;
+  }
+  .dialogue .wakeConfig {
+    margin: 15px 0 12px;
+  }
+  .wordField {
+    height: 42px;
+  }
+  .dialogue p {
+    min-height: 3.2em;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  .dialogue .picker {
+    margin-top: 10px;
+  }
+  .dialogue .monitor {
+    margin: 13px 0;
+  }
+  .dialogue .secondary:not(.cut) {
+    margin-top: 9px;
+  }
+}

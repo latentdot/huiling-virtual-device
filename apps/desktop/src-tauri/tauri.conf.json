@@ -1,0 +1,32 @@
+{
+  "productName": "Huiling Virtual Device",
+  "version": "0.4.0",
+  "identifier": "com.huilingaiot.virtual-device",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "pnpm build",
+    "beforeDevCommand": "pnpm dev --port 1420"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "回聆虚拟设备",
+        "width": 1152,
+        "height": 766,
+        "minWidth": 880,
+        "minHeight": 630,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; media-src 'self' blob:; img-src 'self' data:; style-src 'self' 'unsafe-inline'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/icon.icns", "icons/icon.ico"],
+    "macOS": { "minimumSystemVersion": "14.2" }
+  }
+}

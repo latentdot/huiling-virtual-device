@@ -1,0 +1,198 @@
+.debugTabs,
+.recordActions,
+.recordTracks,
+.track,
+.captureHead,
+.recordEmpty {
+  display: flex;
+  align-items: center;
+}
+.debugTabs {
+  gap: 24px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 15px;
+}
+.debugTabs button {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--muted);
+  padding: 0 0 12px;
+  border-bottom: 2px solid transparent;
+}
+.debugTabs button[aria-pressed='true'] {
+  color: var(--blue);
+  border-color: currentColor;
+}
+.debugTabs span {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 12px;
+  padding-bottom: 12px;
+}
+.debugTabs + .tools {
+  margin-top: 0;
+}
+.recordActions {
+  gap: 12px;
+}
+.recordActions button,
+.track button {
+  color: var(--low);
+  font-size: 12px;
+  gap: 5px;
+  height: 29px;
+}
+.recordActions button:hover,
+.track button:hover {
+  color: var(--blue);
+}
+.recordActions .recordStart {
+  color: var(--blue);
+}
+.recordActions .erase,
+.recordFlag {
+  color: #ba3434;
+}
+.recordActions .erase svg,
+.recordActions .recordStart svg {
+  width: 11px;
+  fill: currentColor;
+}
+.recordActions svg,
+.track svg {
+  width: 15px;
+}
+.recordActions button:disabled,
+.track button:disabled {
+  opacity: 0.36;
+}
+.recordEmpty {
+  flex: 1 1 auto;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  gap: 12px;
+  color: var(--low);
+  background: #f6f8fc;
+  border-radius: 14px;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+.recordEmpty > svg {
+  width: 30px;
+  height: 30px;
+  color: var(--blue);
+}
+.recordEmpty span {
+  font-size: 12px;
+  color: var(--muted);
+}
+.recordEmpty button {
+  color: var(--blue);
+}
+.recordTracks {
+  gap: 10px;
+}
+.track {
+  flex: 1;
+  min-width: 0;
+  gap: 8px;
+  font-size: 12px;
+  background: #f3f6fc;
+  border-radius: 12px;
+  padding: 10px;
+}
+.track small {
+  display: block;
+  color: var(--muted);
+  margin-top: 3px;
+  font-size: 11px;
+}
+.track button {
+  width: 28px;
+  border-radius: 7px;
+}
+.track button:first-child {
+  background: white;
+  color: var(--blue);
+}
+.track button:last-child {
+  margin-left: auto;
+}
+.dev audio {
+  display: none;
+}
+.dev audio.replay {
+  display: block;
+  width: 100%;
+  height: 34px;
+  margin-top: 6px;
+}
+.transcript {
+  flex: 1 1 auto;
+  min-height: 56px;
+  color: var(--low);
+  font-size: 13px;
+  overflow: auto;
+}
+.transcript div {
+  display: grid;
+  grid-template-columns: 56px 51px minmax(0, 1fr);
+  gap: 5px;
+  border-bottom: 1px solid #eff2f6;
+  padding: 9px 0;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.transcript b {
+  color: var(--blue);
+  font-weight: 540;
+}
+.transcript time {
+  font:
+    12px/1.8 Menlo,
+    monospace;
+  color: var(--muted);
+}
+.dev .recordExplain,
+.dev .recordFoot,
+.transcriptTools {
+  margin: 8px 0 12px;
+}
+.recordFoot {
+  overflow-wrap: anywhere;
+}
+.recordFlag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+}
+.recordFlag:before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+@media (max-height: 665px) {
+  .dev {
+    padding: 16px 20px;
+  }
+  .dev .recordExplain,
+  .dev .recordFoot {
+    margin: 4px 0 8px;
+  }
+  .debugTabs {
+    margin-bottom: 10px;
+  }
+  .track {
+    padding: 7px;
+  }
+  .transcriptTools input {
+    height: 32px;
+  }
+  .transcriptTools {
+    margin: 6px 0;
+  }
+}

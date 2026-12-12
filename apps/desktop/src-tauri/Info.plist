@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>NSMicrophoneUsageDescription</key><string>用于本地试音和可选的离线语音唤醒。开始对话后，语音会发送至你选择的平台，结束对话后停止发送。</string>
+<key>NSLocalNetworkUsageDescription</key><string>连接你填写的局域网 OTA 和对话服务。</string>
+</dict></plist>

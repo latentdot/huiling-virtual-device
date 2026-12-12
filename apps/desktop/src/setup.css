@@ -1,0 +1,234 @@
+.editLabel {
+  margin: 0 0 9px;
+  min-height: 20px;
+}
+.editLabel label {
+  margin: 0;
+}
+.editLabel .smallLink,
+.manage .smallLink {
+  color: var(--blue);
+  font-size: 13px;
+  gap: 5px;
+}
+.editLabel .smallLink svg {
+  width: 15px;
+  height: 15px;
+}
+.presets .bookmark {
+  margin-left: auto;
+  color: var(--low);
+  background: none;
+  padding-inline: 4px;
+  gap: 5px;
+}
+.presets .bookmark span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.presets .bookmark svg {
+  width: 15px;
+  height: 15px;
+}
+.presets button:not(.bookmark) {
+  flex-shrink: 0;
+}
+.bargeSetting.voiceSwitch {
+  border-top: 1px solid var(--line);
+  margin: 21px 0 22px;
+  padding-top: 17px;
+  justify-content: space-between;
+  text-align: left;
+  color: inherit;
+}
+.bargeSetting strong {
+  font-size: 14px;
+  font-weight: 580;
+}
+.bargeSetting small {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.bargeSetting i {
+  flex-shrink: 0;
+}
+.bargeSetting:hover strong,
+.macTools button:hover {
+  color: var(--blue);
+}
+.manage {
+  min-height: 0;
+  flex: 1 1 auto;
+  padding: 10px 0;
+}
+.manage h1 {
+  margin: 22px 0 2px;
+}
+.manage p {
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+.manage .field {
+  flex-shrink: 0;
+}
+.manage .field + label {
+  margin-top: 22px;
+}
+.manage .primary {
+  margin-top: 28px;
+  flex-shrink: 0;
+}
+.manage h1 + .field {
+  margin-top: 22px;
+}
+.manage .remove {
+  color: #ba3434;
+  font-size: 13px;
+}
+.removeName {
+  overflow-wrap: anywhere;
+}
+.manage .danger {
+  background: #ba3434;
+}
+.listTitle {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 24px 0 6px;
+}
+.entryList {
+  overflow: auto;
+  flex: 1 1 auto;
+  min-height: 50px;
+}
+.entryList button {
+  color: var(--low);
+}
+.entryList button:hover,
+.entryList [aria-pressed='true'] {
+  color: var(--blue);
+}
+.identityEntry,
+.serverEntry {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  border-bottom: 1px solid var(--line);
+  padding: 14px 4px 14px 1px;
+}
+.identityEntry small {
+  margin-left: auto;
+  color: var(--muted);
+}
+.addresses {
+  margin-top: 14px;
+}
+.serverEntry {
+  padding: 0;
+}
+.serverEntry .chooseUrl {
+  flex: 1;
+  align-items: flex-start;
+  text-align: left;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 0;
+}
+.serverEntry .chooseUrl strong {
+  overflow-wrap: anywhere;
+  font-weight: 550;
+}
+.serverEntry .chooseUrl span {
+  overflow-wrap: anywhere;
+  font-size: 12px;
+  color: var(--muted);
+}
+.serverEntry button + button {
+  width: 30px;
+  height: 36px;
+  flex-shrink: 0;
+}
+.macTools {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--low);
+  font-size: 12px;
+}
+.macTools code {
+  font:
+    550 12px/1.5 ui-monospace,
+    Menlo,
+    monospace;
+  letter-spacing: 0.2px;
+}
+.macTools button {
+  height: 28px;
+  padding: 0 4px;
+  gap: 7px;
+  border-radius: 7px;
+}
+.macTools button:hover {
+  background: #fff9;
+}
+.macTools svg {
+  width: 14px;
+  height: 14px;
+}
+@media (max-height: 735px) {
+  .bargeSetting.voiceSwitch {
+    margin: 16px 0;
+    padding-top: 14px;
+  }
+  .connectForm p {
+    margin-bottom: 20px;
+  }
+}
+@media (max-height: 665px) {
+  .setup .connectForm p {
+    margin: 5px 0 11px;
+  }
+  .setup .connectForm .editLabel {
+    margin-bottom: 6px;
+  }
+  .setup .connectForm .presets {
+    margin-top: 8px;
+  }
+  .setup:has([role='alert'], .advice) .bargeSetting.voiceSwitch {
+    margin: 8px 0;
+    padding-top: 8px;
+  }
+  .bargeSetting.voiceSwitch {
+    margin: 13px 0;
+    padding-top: 12px;
+  }
+  .manage {
+    padding: 0;
+  }
+  .manage h1 {
+    margin-top: 14px;
+  }
+  .manage .primary {
+    margin-top: 16px;
+  }
+  .manage p {
+    margin-bottom: 14px;
+  }
+}
+@container (max-width:445px) {
+  .macTools {
+    gap: 0;
+  }
+  .macTools code {
+    font-size: 11px;
+    letter-spacing: 0;
+  }
+  .macTools button {
+    gap: 4px;
+    padding: 0 2px;
+  }
+}

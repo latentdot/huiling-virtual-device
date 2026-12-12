@@ -1,0 +1,15 @@
+export const states: Record<string, string> = {
+  checking: '正在自检',
+  idle: '等待连接',
+  binding: '等待绑定',
+  connecting: '正在连接',
+  ready: '设备就绪',
+  opening: '正在开启麦克风',
+  standby: '待唤醒',
+  arming: '准备唤醒',
+  armed: '待唤醒',
+  waking: '正在唤醒',
+  listening: '聆听中',
+  waiting: '等待回复',
+  playing: '正在播放',
+}

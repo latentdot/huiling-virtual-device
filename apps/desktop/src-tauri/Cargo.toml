@@ -1,0 +1,29 @@
+[package]
+name="hvd-desktop"
+version.workspace=true
+edition.workspace=true
+license.workspace=true
+
+[build-dependencies]
+tauri-build = {version="2",features= [] }
+
+[dependencies]
+tauri= {version="2",features= [] }
+hvd-device= {path="../../../crates/device"}
+serde.workspace=true
+serde_json.workspace=true
+tokio.workspace=true
+anyhow.workspace=true
+tempfile = "3"
+hound = "3.5"
+earshot = "=0.1.0"
+sonora = "0.3.0"
+pinyin = "0.11"
+libloading = "0.8"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = "0.6"
+objc2-foundation = { version="0.3", default-features=false, features= ["NSString", "NSArray"] }
+objc2-app-kit = { version="0.3", default-features=false, features= ["NSRunningApplication", "libc"] }
+objc2-av-foundation = { version="0.3", default-features=false, features= ["AVCaptureDevice", "AVMediaFormat", "block2"] }
+block2 = "0.6"
