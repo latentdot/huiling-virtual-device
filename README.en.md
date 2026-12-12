@@ -78,8 +78,12 @@ Huiling Technology developed this client independently of the Xiaozhi firmware a
 
 <a href="docs/assets/wecom.png"><img align="right" width="148" src="docs/assets/wecom.png" alt="Huiling Technology WeCom contact QR code. Click to enlarge."></a>
 
-[Huiling Technology](https://www.huilingaiot.com/) builds [Huiling AIoT](https://www.huilingaiot.com/projects/aiot-standard-platform/), a commercial platform for voice interaction, device management and usage-based billing. Hardware teams can host it themselves and switch between integrated AI providers without asking users to pair their devices again.
+[Huiling Technology](https://www.huilingaiot.com/) specializes in AI interaction, taking products from hardware and software design through volume production.
 
-Huiling develops custom hardware and software, from component selection and prototyping through production. If you already have a device, the team can adapt its firmware or connect it to your existing systems.
+**[Huiling AIoT Standard Platform](https://www.huilingaiot.com/projects/aiot-standard-platform/)** brings together voice and vision, AI agents, knowledge bases, tool calling, device management and billing. Teams can deploy it on their own servers and reuse these capabilities across products.
+
+Teams can choose APIs from major speech recognition, language model and speech synthesis providers, run their own models or use per-device licenses from multiple vendors. As costs or performance change, teams can switch between integrated providers. Device bindings, agent settings, knowledge bases and business records stay on the company’s own platform. There’s no data migration, and users don’t need to pair their devices again.
+
+For **custom development and manufacturing**, Huiling can design the hardware, develop the firmware, client apps and backend services, then handle system integration, prototype testing and volume production. Teams can keep their existing hardware and software and choose the platform, development or manufacturing services independently.
 
 [Contact Huiling on WeCom](https://work.weixin.qq.com/u/vc405e20d3ecc5ae59?v=5.0.9.224799&bb=346cdb084d) or scan with WeChat. For client support, [open an issue](https://github.com/latentdot/huiling-virtual-device/issues).

@@ -17,6 +17,6 @@
 
 - [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)：设备固件与协议参考。
 - [xinnan-tech/xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server)：独立维护的社区开源服务端。
-- [回聆科技](https://www.huilingaiot.com/)：面向智能硬件企业的 AI 交互、软硬件定制开发和业务系统集成。
-- [回聆 AIoT 标准平台](https://www.huilingaiot.com/projects/aiot-standard-platform/)：可独立部署的商业平台，支持多服务商接入、设备管理和用量计费。商业平台不在本仓库内。
+- [回聆科技](https://www.huilingaiot.com/)：专注于 AI 交互，提供硬件设计、固件、客户端与服务端开发、整机联调、样机验证和量产交付的一站式解决方案。标准平台、软硬件开发和生产可按需选择，不捆绑。
+- [回聆 AIoT 标准平台](https://www.huilingaiot.com/projects/aiot-standard-platform/)：可独立部署的商业平台，涵盖语音与视觉交互、智能体、知识库、工具调用、设备管理和运营计费。支持主流 AI 接口、自部署模型及多家厂商按设备授权的 AI 服务（License）。切换已接入的服务时，设备绑定、智能体配置、知识库和业务记录保留在企业自己的平台，无需迁移数据或重新绑定设备。商业平台不在本仓库内。
 - [回聆在线演示](https://demo.huilingaiot.com/)：仅供企业评估，积分售价相对较高，不建议个人长期使用。

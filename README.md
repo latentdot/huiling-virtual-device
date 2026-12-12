@@ -78,8 +78,12 @@
 
 <a href="docs/assets/wecom.png"><img align="right" width="148" src="docs/assets/wecom.png" alt="回聆科技企业微信，点击查看大图"></a>
 
-[回聆科技](https://www.huilingaiot.com/)为智能硬件团队提供 AI 语音交互方案。[回聆 AIoT 标准平台](https://www.huilingaiot.com/projects/aiot-standard-platform/)可独立部署，内置语音对话、设备管理和用量计费。切换已接入的 AI 服务时，用户无需重新绑定设备。
+[回聆科技](https://www.huilingaiot.com/)专注于 AI 交互，为企业提供从软硬件研发到量产交付的一站式解决方案。
 
-回聆也提供软硬件定制开发，从硬件选型、样机验证到量产交付。已有设备的团队可以只做固件适配，或将语音助手接入现有业务系统。
+**[回聆 AIoT 标准平台](https://www.huilingaiot.com/projects/aiot-standard-platform/)** 覆盖语音与视觉交互、智能体、知识库、工具调用、设备管理和运营计费等行业通用功能。企业可在自己的服务器上独立部署，无需从头搭建后台。
+
+平台支持主流语音识别、大模型和语音合成 API，也支持自部署模型和多家厂商按设备授权的 AI 服务（License）。企业可根据效果和成本按需接入。切换已接入的服务时，设备绑定、智能体配置、知识库和业务记录仍保留在企业自己的平台上，无需迁移数据，用户也不用重新绑定设备。
+
+需要**软硬件定制开发**时，回聆可从硬件设计做起，配套开发固件、客户端和服务端，再完成整机联调、样机验证和批量生产。已有的硬件和自研系统可以继续沿用。标准平台、软硬件开发和生产均可按需选择，不捆绑。
 
 **产品合作** · [企业微信联系回聆科技](https://work.weixin.qq.com/u/vc405e20d3ecc5ae59?v=5.0.9.224799&bb=346cdb084d) 或用微信扫码。项目使用问题请提交 [Issue](https://github.com/latentdot/huiling-virtual-device/issues)。
