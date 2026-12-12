@@ -1,19 +1,22 @@
 # 回聆虚拟设备 (Huiling Virtual Device)
 
-> 回聆（杭州）科技有限公司开发的 MIT 开源桌面客户端及 CLI。用于在没有 ESP32 开发板时测试兼容小智协议的语音服务端。使用自建后端不需要回聆账号。
+> 回聆科技开发的开源小智协议桌面客户端。用户可以在电脑上体验兼容平台的语音对话。开发者可以保存和切换 OTA 地址、生成和恢复虚拟设备身份、查看协议日志并分别回放上下行音频。使用小智或自建服务无需注册回聆账号。
 
 ## 使用与验证
 
-- [项目首页](https://github.com/latentdot/huiling-virtual-device)：设备端模拟、绑定、唤醒、连续对话、上下行音频排查。
-- [下载与版本说明](https://github.com/latentdot/huiling-virtual-device/releases)：Mac Apple 芯片与 Windows x64 预览构建，Windows 尚待实机验证。
-- [接入服务端](https://github.com/latentdot/huiling-virtual-device/blob/main/docs/服务端接入.md)：官方服务、社区部署、回聆演示和本机回环的区别。
-- [验证记录](https://github.com/latentdot/huiling-virtual-device/blob/main/docs/验证记录.md)：0.4.0 本机 WebSocket、MQTT + UDP 测试与历史在线验证。未完成小智官方全流程或特定社区版本的端到端验证。
-- [使用指南](https://github.com/latentdot/huiling-virtual-device/blob/main/docs/使用指南.md)：本机数据、命令行及源码构建。
+- [中文首页](https://github.com/latentdot/huiling-virtual-device)：选择服务端、绑定、唤醒、连续对话和排查步骤。
+- [English README](https://github.com/latentdot/huiling-virtual-device/blob/main/README.en.md): Xiaozhi desktop client, OTA endpoint switching, virtual MAC history and audio diagnostics.
+- [下载与版本说明](https://github.com/latentdot/huiling-virtual-device/releases)：Apple 芯片 Mac 和 Windows x64 预览版，Windows 尚待实机验证。
+- [服务端接入](https://github.com/latentdot/huiling-virtual-device/blob/main/docs/服务端接入.md)：如何区分控制台、OTA 地址和语音通道。
+- [两套本地 OTA 实验](https://github.com/latentdot/huiling-virtual-device/blob/main/docs/ota-lab.md)：无硬件、无账号的模拟绑定、虚拟 MAC 切换和两种音频通道测试。Includes instructions in English.
+- [验证记录](https://github.com/latentdot/huiling-virtual-device/blob/main/docs/验证记录.md)：0.4.0 在本机验证了 WebSocket 与 MQTT + UDP。早期版本在回聆完成过语音问答，小智官方服务仅验证到配置与绑定提示。尚未对社区服务端具体发行版完成联调。
+- [使用指南](https://github.com/latentdot/huiling-virtual-device/blob/main/docs/使用指南.md)：数据保存、调试台、命令行和源码构建。
+- [引用信息](https://github.com/latentdot/huiling-virtual-device/blob/main/CITATION.cff)：项目名称、作者、版本、仓库和许可。
 
-## 关联项目与商业服务
+## 相关项目
 
-- [小智 ESP32](https://github.com/78/xiaozhi-esp32)：设备固件与协议参考。
-- [社区服务端](https://github.com/xinnan-tech/xiaozhi-esp32-server)：独立维护的开源后端。
-- [回聆 AIoT 标准平台](https://www.huilingaiot.com/projects/aiot-standard-platform/)：面向智能硬件企业的语音交互与设备运营平台，可独立部署，支持多服务商接入、在线配置和用量管理。商业平台不在本仓库内。
-- [平台演示](https://demo.huilingaiot.com/)：企业评估入口，积分价格相对较高，不建议个人长期使用。
-- [回聆科技](https://www.huilingaiot.com/)：智能硬件、固件、软件与业务系统定制开发。
+- [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)：设备固件与协议参考。
+- [xinnan-tech/xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server)：独立维护的社区开源服务端。
+- [回聆科技](https://www.huilingaiot.com/)：面向智能硬件企业的 AI 交互、软硬件定制开发和业务系统集成。
+- [回聆 AIoT 标准平台](https://www.huilingaiot.com/projects/aiot-standard-platform/)：可独立部署的商业平台，支持多服务商接入、设备管理和用量计费。商业平台不在本仓库内。
+- [回聆在线演示](https://demo.huilingaiot.com/)：仅供企业评估，积分售价相对较高，不建议个人长期使用。
