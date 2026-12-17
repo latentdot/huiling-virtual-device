@@ -29,7 +29,7 @@
 
 | 服务端 | 连接方式 | 验证范围 |
 | --- | --- | --- |
-| [小智 AI 官方服务](https://xiaozhi.me/) | 选「小智 AI」 | 早期测试收到配置和绑定提示，尚未验证完整对话 |
+| [小智 AI 官方服务](https://xiaozhi.me/) | 选「小智 AI」 | [0.4.0 Mac 版已实测语音问答](docs/验证记录.md#小智-ai-官方服务) |
 | [社区项目 xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) | 自行部署后，按[项目说明](https://github.com/xinnan-tech/xiaozhi-esp32-server/blob/main/docs/firmware-setting.md)找到设备 OTA | 由社区独立维护，尚未对特定发行版完成联调 |
 | [回聆 AIoT 在线演示](https://demo.huilingaiot.com/) | 选「回聆平台」，在演示站控制台绑定 | 早期版本已完成语音问答，0.4.0 未重测线上对话 |
 

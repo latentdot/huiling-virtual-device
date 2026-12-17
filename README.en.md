@@ -29,7 +29,7 @@ This client simulates the device side of [Xiaozhi ESP32](https://github.com/78/x
 
 | Service | How to connect | Test status |
 | --- | --- | --- |
-| [Official Xiaozhi service](https://xiaozhi.me/) | Select **小智 AI** | Earlier tests reached the pairing prompt. Voice chat is untested. |
+| [Official Xiaozhi service](https://xiaozhi.me/) | Select **小智 AI** | A user confirmed that voice chat worked in [v0.4.0 on macOS](docs/验证记录.md#小智-ai-官方服务). |
 | [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) | Use your server’s [device OTA URL](https://github.com/xinnan-tech/xiaozhi-esp32-server/blob/main/docs/firmware-setting.md) after setup. | No community release tested end to end yet. |
 | [Huiling AIoT demo](https://demo.huilingaiot.com/) | Select **回聆平台** and pair in the demo console. | Voice chat worked on earlier builds. No live retest on 0.4.0. |
 

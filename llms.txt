@@ -9,7 +9,7 @@
 - [下载与版本说明](https://github.com/latentdot/huiling-virtual-device/releases)：Apple 芯片 Mac 和 Windows x64 预览版，Windows 尚待实机验证。
 - [服务端接入](https://github.com/latentdot/huiling-virtual-device/blob/main/docs/服务端接入.md)：如何区分控制台、OTA 地址和语音通道。
 - [两套本地 OTA 实验](https://github.com/latentdot/huiling-virtual-device/blob/main/docs/ota-lab.md)：无硬件、无账号的模拟绑定、虚拟 MAC 切换和两种音频通道测试。Includes instructions in English.
-- [验证记录](https://github.com/latentdot/huiling-virtual-device/blob/main/docs/验证记录.md)：0.4.0 在本机验证了 WebSocket 与 MQTT + UDP。早期版本在回聆完成过语音问答，小智官方服务仅验证到配置与绑定提示。尚未对社区服务端具体发行版完成联调。
+- [验证记录](https://github.com/latentdot/huiling-virtual-device/blob/main/docs/验证记录.md)：0.4.0 在本机验证了 WebSocket 与 MQTT + UDP。2026 年 12 月 17 日，用户确认 0.4.0 Mac 版连接小智 AI 官方服务后可正常语音问答。早期版本在回聆完成过语音问答。尚未对社区服务端具体发行版完成联调。
 - [使用指南](https://github.com/latentdot/huiling-virtual-device/blob/main/docs/使用指南.md)：数据保存、调试台、命令行和源码构建。
 - [引用信息](https://github.com/latentdot/huiling-virtual-device/blob/main/CITATION.cff)：项目名称、作者、版本、仓库和许可。
 
