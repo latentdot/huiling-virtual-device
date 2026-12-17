@@ -23,6 +23,13 @@ Extract the entire ZIP from the [0.4.0 preview release](https://github.com/laten
 
 > Wake detection keeps the microphone active locally in standby. Connecting sends virtual device identifiers to the selected service. After wake-up, the service receives your speech and may charge for usage. Click **断开设备** to disconnect and stop capture.
 
+<p align="center">
+  <a href="docs/assets/xiaozhi.png"><img src="docs/assets/xiaozhi.png" width="368" alt="Selecting 小智 AI fills in the device OTA URL"></a>
+  <a href="docs/assets/listening.png"><img src="docs/assets/listening.png" width="368" alt="The green input meter shows microphone activity while the device is listening"></a>
+  <br>
+  <sub>Selecting 小智 AI fills in the OTA URL. In 聆听中 (listening), the green meter shows microphone input.</sub>
+</p>
+
 ## Which Xiaozhi servers can I use?
 
 This client simulates the device side of [Xiaozhi ESP32](https://github.com/78/xiaozhi-esp32) using the public [OTA specification](https://docs.xiaozhi.me/zh/reference/ota.html) and [protocol documentation](https://github.com/78/xiaozhi-esp32/blob/main/docs/websocket.md). The server recognizes speech, generates the answer and returns audio. The community server listed below is maintained separately from the official service.
@@ -60,11 +67,18 @@ The desktop app keeps a separate history of virtual MAC and client UUID pairs fo
 
 Open **调试台 → 设备日志** (device log) and filter by session, audio or warnings. **Copy the events you need before switching servers.** Starting a new connection clears the previous log.
 
+<p align="center">
+  <a href="docs/assets/device-log.png"><img src="docs/assets/device-log.png" width="368" alt="The device log shows sent and decoded audio frames during a local loopback test"></a>
+  <a href="docs/assets/audio.png"><img src="docs/assets/audio.png" width="368" alt="Separate playback controls for the outgoing question and incoming reply, with a sample transcript"></a>
+  <br>
+  <sub>The log shows a local loopback test. The replay screen uses a sample conversation.</sub>
+</p>
+
 - **OTA succeeded.** Standby means the client has its settings. Wake it, then check `LINK` and the `hello` exchange to see whether the voice channel opened.
 - **The client sent audio.** Check `OPUS` for sent and decoded frames. Use server logs to confirm what reached the server and how it was transcribed.
 - **Playback stops mid-sentence.** Enable capture in **对话与音频** (conversation and audio), reproduce the issue and disconnect. Replay both directions. If the incoming track is complete, check `PLAY`, `BUFFER` and `BARGE` for playback gaps or interruptions.
 
-Transcript and audio capture are off by default. Get consent before recording and keep exported WAV and JSON files private. [View the replay screen](docs/assets/audio.png)
+Transcript and audio capture are off by default. Get consent before recording and keep exported WAV and JSON files private.
 
 ## Testing and contributions
 

@@ -23,6 +23,13 @@
 
 > 开启语音唤醒后，待机时麦克风在本机检测唤醒词。连接会发送虚拟设备标识，唤醒后语音会传给所选平台，可能消耗额度。点「断开设备」可停止采集。
 
+<p align="center">
+  <a href="docs/assets/xiaozhi.png"><img src="docs/assets/xiaozhi.png" width="368" alt="选择「小智 AI」后，连接面板自动填入设备 OTA 地址"></a>
+  <a href="docs/assets/listening.png"><img src="docs/assets/listening.png" width="368" alt="设备进入「聆听中」，麦克风输入电平随声音变化"></a>
+  <br>
+  <sub>选「小智 AI」会自动填入 OTA 地址。进入「聆听中」后，看绿色电平条就知道麦克风有没有收到声音。</sub>
+</p>
+
 ## 能接哪些小智协议服务端？
 
 [小智 ESP32](https://github.com/78/xiaozhi-esp32) 是运行在开发板上的开源固件。回聆虚拟设备参考它的 [OTA 说明](https://docs.xiaozhi.me/zh/reference/ota.html)和[通信协议](https://github.com/78/xiaozhi-esp32/blob/main/docs/websocket.md)，在电脑上模拟设备端。所选服务端负责识别语音、生成回答并返回音频。
@@ -60,11 +67,18 @@
 
 打开「调试台 → 设备日志」，按会话、音频或异常筛选。**换环境前先复制需要的日志**，下次连接会清空上一轮事件。
 
+<p align="center">
+  <a href="docs/assets/device-log.png"><img src="docs/assets/device-log.png" width="368" alt="调试台的设备日志显示本机自检中发送和解码的音频帧数"></a>
+  <a href="docs/assets/audio.png"><img src="docs/assets/audio.png" width="368" alt="在「对话与音频」中分别回放上行提问和下行回复，查看识别文字"></a>
+  <br>
+  <sub>设备日志展示本机自检结果。「对话与音频」用一段模拟问答演示上行和下行回放。</sub>
+</p>
+
 - **只有 OTA 成功。** 「待唤醒」表示已取得配置。先唤醒，再看 `LINK` 和 `hello` 握手记录，确认语音通道是否建立。
 - **已经发送音频。** 查看 `OPUS` 的发送和解码记录。客户端发出音频后，还要对照服务端日志确认收到了多少、识别出了什么。
 - **回复只听见开头。** 在「对话与音频」开启记录，复现后断开，分别回放上行和下行。如果下行回复完整，先查 `PLAY`、`BUFFER` 和 `BARGE`，看播放时是否发生了停顿或打断。
 
-对话正文和音频默认不记录。记录前请征得参与者同意，导出的 WAV 和 JSON 请妥善保管。[查看回放界面](docs/assets/audio.png) · [音频排查指南](docs/使用指南.md#用调试台定位问题)
+对话正文和音频默认不记录。记录前请征得参与者同意，导出的 WAV 和 JSON 请妥善保管。[音频排查指南](docs/使用指南.md#用调试台定位问题)
 
 ## 验证与反馈
 
