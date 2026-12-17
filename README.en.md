@@ -34,11 +34,13 @@ Extract the entire ZIP from the [0.4.0 preview release](https://github.com/laten
 
 This client simulates the device side of [Xiaozhi ESP32](https://github.com/78/xiaozhi-esp32) using the public [OTA specification](https://docs.xiaozhi.me/zh/reference/ota.html) and [protocol documentation](https://github.com/78/xiaozhi-esp32/blob/main/docs/websocket.md). The server recognizes speech, generates the answer and returns audio. The community server listed below is maintained separately from the official service.
 
-| Service | How to connect | Test status |
-| --- | --- | --- |
-| [Official Xiaozhi service](https://xiaozhi.me/) | Select **小智 AI** | A user confirmed that voice chat worked in [v0.4.0 on macOS](docs/验证记录.md#小智-ai-官方服务). |
-| [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) | Use your server’s [device OTA URL](https://github.com/xinnan-tech/xiaozhi-esp32-server/blob/main/docs/firmware-setting.md) after setup. | No community release tested end to end yet. |
-| [Huiling AIoT demo](https://demo.huilingaiot.com/) | Select **回聆平台** and pair in the demo console. | Voice chat worked on earlier builds. No live retest on 0.4.0. |
+**Voice chat works on macOS with all three services below.** [Test notes in Chinese](docs/验证记录.md#语音问答实测)
+
+| Service | How to connect |
+| --- | --- |
+| [Official Xiaozhi service](https://xiaozhi.me/) | Select **小智 AI** |
+| [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) | Use your server’s [device OTA URL](https://github.com/xinnan-tech/xiaozhi-esp32-server/blob/main/docs/firmware-setting.md) after setup. |
+| [Huiling AIoT demo](https://demo.huilingaiot.com/) | Select **回聆平台** and pair in the demo console. |
 
 You don’t need a Huiling account to use Xiaozhi or your own server. The Huiling demo is for business evaluation. Credit prices are relatively high, so we don’t recommend it for long-term personal use.
 

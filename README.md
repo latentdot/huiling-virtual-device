@@ -34,11 +34,13 @@
 
 [小智 ESP32](https://github.com/78/xiaozhi-esp32) 是运行在开发板上的开源固件。回聆虚拟设备参考它的 [OTA 说明](https://docs.xiaozhi.me/zh/reference/ota.html)和[通信协议](https://github.com/78/xiaozhi-esp32/blob/main/docs/websocket.md)，在电脑上模拟设备端。所选服务端负责识别语音、生成回答并返回音频。
 
-| 服务端 | 连接方式 | 验证范围 |
-| --- | --- | --- |
-| [小智 AI 官方服务](https://xiaozhi.me/) | 选「小智 AI」 | [0.4.0 Mac 版已实测语音问答](docs/验证记录.md#小智-ai-官方服务) |
-| [社区项目 xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) | 自行部署后，按[项目说明](https://github.com/xinnan-tech/xiaozhi-esp32-server/blob/main/docs/firmware-setting.md)找到设备 OTA | 由社区独立维护，尚未对特定发行版完成联调 |
-| [回聆 AIoT 在线演示](https://demo.huilingaiot.com/) | 选「回聆平台」，在演示站控制台绑定 | 早期版本已完成语音问答，0.4.0 未重测线上对话 |
+**Mac 版实测，以下三种服务端均可正常语音问答。** [查看验证记录](docs/验证记录.md#语音问答实测)
+
+| 服务端 | 连接方式 |
+| --- | --- |
+| [小智 AI 官方服务](https://xiaozhi.me/) | 选「小智 AI」 |
+| [社区项目 xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) | 自行部署后，按[项目说明](https://github.com/xinnan-tech/xiaozhi-esp32-server/blob/main/docs/firmware-setting.md)找到设备 OTA |
+| [回聆 AIoT 在线演示](https://demo.huilingaiot.com/) | 选「回聆平台」，在演示站控制台绑定 |
 
 **使用小智或自建服务无需回聆账号。** 回聆演示站仅供企业评估，未面向个人日常运营。演示积分售价相对较高，不建议个人长期充值使用。
 
